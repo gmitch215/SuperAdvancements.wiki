@@ -16,7 +16,7 @@ Advancements without criteria, by default, can't be granted, even manually with 
 
 Both Triggers exist in Vanilla Minecraft. `ATrigger.tick()` will cause the advancement criteria to be marked as complete within **1 tick** of the Advancement being completed. `ATrigger.location` will cause the advancement criteria to be marked as complete within **1 second** of the Advancement being completed. 1 Minecraft Tick is equal to about 1/20 of a second, or 50ms, the fastest processing speed at which Vanilla Minecraft computes server updates.
 
-While there is a lack of real-life usage for both triggers, they are provided simply because they are available.
+Real-life usage in Vanilla Minecraft is to automatically grant an Advancement upon joining or loading the game, albeit either trigger can be used based on loading task time.
 
 ## Why don't advancement displays fetched from `BukkitAdvancementManager#getAdvancement` match an API display?
 

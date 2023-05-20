@@ -17,3 +17,11 @@ Advancements without criteria, by default, can't be granted, even manually with 
 Both Triggers exist in Vanilla Minecraft. `ATrigger.tick()` will cause the advancement criteria to be marked as complete within **1 tick** of the Advancement being completed. `ATrigger.location` will cause the advancement criteria to be marked as complete within **1 second** of the Advancement being completed. 1 Minecraft Tick is equal to about 1/20 of a second, or 50ms, the fastest processing speed at which Vanilla Minecraft computes server updates.
 
 While there is a lack of real-life usage for both triggers, they are provided simply because they are available.
+
+## Why don't advancement displays fetched from `BukkitAdvancementManager#getAdvancement` match an API display?
+
+Because of the way Advancements are passed through packets, completion data written in player data, and converting to and from NMS and the SuperAdvancement API, it is not possible to sustain the original display object in the NMS Advancement Object.
+
+When fetching Advancements through `BukkitAdvancementManager#getAdvancement`, the Advancement Display cannot be cast to PaperDisplay, SpigotDisplay, or BukkitDisplay, and is instead a Wrapper around the NMS Display Info for an NMS Advancement.
+
+If you need the original display used in the Advancement, recreate it using `ADisplay#getTitleAsString` and `ADisplay#getDescriptionAsString`.

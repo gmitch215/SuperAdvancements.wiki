@@ -87,5 +87,7 @@ dependencies {
 <details>
   <summary>External JAR</summary>
 
-JAR Builds of SuperAdvancements for Bukkit, Spigot, and Paper are available here: https://ci.codemc.io/job/gamercoder215/job/SuperAdvancements/
+JAR Builds of SuperAdvancements for Bukkit, Spigot, and Paper are available here:
+
+https://ci.codemc.io/job/gamercoder215/job/SuperAdvancements/
 </details>

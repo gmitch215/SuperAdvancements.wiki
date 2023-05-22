@@ -1,5 +1,3 @@
-# Granting and Revoking Advancements
-
 Advancements can be achieved through their criteria, but can also be manually granted and revoked, most commonly applicable when a custom path to achieving the Advancement is necessary.
 
 ## Granting Advancements

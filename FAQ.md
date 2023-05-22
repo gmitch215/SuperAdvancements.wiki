@@ -1,5 +1,3 @@
-# FAQ
-
 A list of potential Frequently Asked Questions about SuperAdvancements and Advancements in Minecraft.
 
 More in-depth and technical explanations for Vanilla Minecraft-specific topics are available at [Advancement/JSON format](https://minecraft.fandom.com/wiki/Advancement/JSON_format) on the Minecraft Wiki.

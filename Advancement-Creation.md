@@ -1,5 +1,3 @@
-# Advancement Creation
-
 This page will demonstrate creating Advancements with SuperAdvancements.
 
 The `Advancement.builder()` method is the primary way to create advancements.

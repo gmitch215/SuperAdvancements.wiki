@@ -1,5 +1,3 @@
-# Adding and Removing Advancements
-
 Players cannot see all advancements constructed with `Advancement.builder()` automatically, and must manually be added using `PlayerAdvancementManager`.
 
 ```java

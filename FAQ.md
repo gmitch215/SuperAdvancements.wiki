@@ -12,7 +12,7 @@ Advancements without criteria, by default, can't be granted, even manually with 
 
 ## `ATrigger.tick()` vs `ATrigger.location()`
 
-Both Triggers exist in Vanilla Minecraft. `ATrigger.tick()` will cause the advancement criteria to be marked as complete within **1 tick** of the Advancement being completed. `ATrigger.location` will cause the advancement criteria to be marked as complete within **1 second** of the Advancement being completed. 1 Minecraft Tick is equal to about 1/20 of a second, or 50ms, the fastest processing speed at which Vanilla Minecraft computes server updates.
+Both Triggers exist in Vanilla Minecraft. `ATrigger.tick()` will cause the advancement criteria to be marked as complete within **1 tick** of the Advancement being added to the player. `ATrigger.location` will cause the advancement criteria to be marked as complete within **1 second** of the Advancement being added to the player. 1 Minecraft Tick is equal to about 1/20 of a second, or 50ms, the fastest processing speed at which Vanilla Minecraft computes server updates.
 
 Real-life usage in Vanilla Minecraft is to automatically grant an Advancement upon joining or loading the game, albeit either trigger can be used based on loading task time.
 

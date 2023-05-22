@@ -1,5 +1,3 @@
-# Setup
-
 ## 📥 Installation
 [![GitHub License](https://img.shields.io/github/license/GamerCoder215/SuperAdvancements)](https://github.com/GamerCoder215/SuperAdvancements/blob/master/LICENSE)
 [![Project Status](https://github.com/GamerCoder215/SuperAdvancements/actions/workflows/build.yml/badge.svg)](https://github.com/GamerCoder215/SuperAdvancements/actions/workflows/build.yml)

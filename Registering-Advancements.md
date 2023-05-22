@@ -1,5 +1,3 @@
-# Registering Advancements
-
 The Minecraft Server has a built-in list of advancements that are available on the server. SuperAdvancements will automatically register advancements added through `PlayerAdvancementManager#grant`, `PlayerAdvancementManager#getProgress`, and other advancement-related methods. However, manual registration and unregistration are also possible.
 
 ## Registering Advancements

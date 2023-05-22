@@ -1,5 +1,3 @@
-# Advancement Flags
-
 Advancements can have additional information, or flags, to demonstrate special conditions for the advancement.
 
 ```java

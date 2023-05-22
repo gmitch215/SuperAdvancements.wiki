@@ -1,5 +1,3 @@
-# Converting to Bukkit
-
 SuperAdvancements has a built-in method of converting between SuperAdvancements Advancements and Bukkit Advancements.
 
 SuperAdvancements does not provide any events for Advancement Completion because that is handled inside the Server Code, so we interop with the existing [PlayerAdvancementDoneEvent](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/player/PlayerAdvancementDoneEvent.html) event.

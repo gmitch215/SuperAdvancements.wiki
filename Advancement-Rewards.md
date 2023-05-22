@@ -1,5 +1,3 @@
-# Advancement Rewards
-
 Minecraft has a built-in method of adding rewards for completing Advancements.
 
 ```java
